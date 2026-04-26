@@ -1,0 +1,44 @@
+[
+  {
+    "id": "usr-001",
+    "fullName": "Dr. Hassan Bilal",
+    "email": "hospital@dams.pk",
+    "password": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+    "role": "hp",
+    "pharmacy": "City Hospital Pharmacy",
+    "licenseNo": "PPC-2022-00123",
+    "drugLicense": "DL-2022-00456",
+    "cnic": "35202-1234567-1",
+    "contact": "+92-300-1234567",
+    "status": "approved",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "usr-002",
+    "fullName": "Pharm. Sara Qureshi",
+    "email": "pharmacy@dams.pk",
+    "password": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+    "role": "cp",
+    "pharmacy": "Al-Shifa Pharmacy",
+    "licenseNo": "PPC-2022-00456",
+    "drugLicense": "DL-2022-00789",
+    "cnic": "35202-7654321-2",
+    "contact": "+92-300-7654321",
+    "status": "approved",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "usr-003",
+    "fullName": "Admin User",
+    "email": "admin@dams.pk",
+    "password": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+    "role": "admin",
+    "pharmacy": "DAMS Central",
+    "licenseNo": "N/A",
+    "drugLicense": "N/A",
+    "cnic": "35202-9999999-9",
+    "contact": "+92-300-0000000",
+    "status": "approved",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  }
+]

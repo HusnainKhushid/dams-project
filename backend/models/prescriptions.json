@@ -1,0 +1,55 @@
+[
+  {
+    "id": "RX-CP-2026-044",
+    "type": "cp",
+    "customerName": "Nadia Iqbal",
+    "cnic": "35203-1111111-1",
+    "age": 45,
+    "gender": "Female",
+    "prescribedBy": "Dr. Fatima (External)",
+    "pharmacistId": "usr-002",
+    "pharmacy": "Al-Shifa Pharmacy",
+    "drugs": [
+      { "name": "Metformin 500mg", "dose": "2x daily", "qty": 60 },
+      { "name": "Omeprazole 20mg", "dose": "1x daily", "qty": 30 }
+    ],
+    "status": "pending",
+    "prescriptionImage": null,
+    "createdAt": "2026-04-19T11:30:00.000Z"
+  },
+  {
+    "id": "RX-CP-2026-043",
+    "type": "cp",
+    "customerName": "Rizwan Anwar",
+    "cnic": "35205-2222222-2",
+    "age": 60,
+    "gender": "Male",
+    "prescribedBy": "Dr. Ahmed (City Hospital)",
+    "pharmacistId": "usr-002",
+    "pharmacy": "Al-Shifa Pharmacy",
+    "drugs": [
+      { "name": "Atorvastatin 20mg", "dose": "1x night", "qty": 60 },
+      { "name": "Aspirin 75mg", "dose": "1x daily", "qty": 30 }
+    ],
+    "status": "pending",
+    "prescriptionImage": null,
+    "createdAt": "2026-04-19T11:00:00.000Z"
+  },
+  {
+    "id": "RX-CP-2026-042",
+    "type": "cp",
+    "customerName": "Bilal Chaudhry",
+    "cnic": "35201-3333333-3",
+    "age": 28,
+    "gender": "Male",
+    "prescribedBy": "Dr. Kamran",
+    "pharmacistId": "usr-002",
+    "pharmacy": "Al-Shifa Pharmacy",
+    "drugs": [
+      { "name": "Amoxicillin 250mg", "dose": "3x daily", "qty": 21 }
+    ],
+    "status": "dispensed",
+    "prescriptionImage": null,
+    "createdAt": "2026-04-19T10:55:00.000Z"
+  }
+]

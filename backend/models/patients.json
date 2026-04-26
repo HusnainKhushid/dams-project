@@ -1,0 +1,6 @@
+[
+  { "id": "pat-001", "name": "Zara Malik", "cnic": "35202-4444444-4", "age": 38, "bloodGroup": "A+", "contact": "+92-300-1111111", "ward": "Cardiology W3", "diagnosis": "Hypertension", "drugs": "Amlodipine, Lisinopril", "status": "admitted", "addedBy": "usr-001" },
+  { "id": "pat-002", "name": "Omar Sheikh", "cnic": "35201-5555555-5", "age": 52, "bloodGroup": "B+", "contact": "+92-300-2222222", "ward": "ICU W1", "diagnosis": "Diabetes", "drugs": "Metformin", "status": "admitted", "addedBy": "usr-001" },
+  { "id": "pat-003", "name": "Hina Baig", "cnic": "35204-6666666-6", "age": 9, "bloodGroup": "O+", "contact": "+92-300-3333333", "ward": "Pediatrics", "diagnosis": "Asthma", "drugs": "Salbutamol", "status": "admitted", "addedBy": "usr-001" },
+  { "id": "pat-004", "name": "Ali Raza", "cnic": "35200-7777777-7", "age": 34, "bloodGroup": "AB-", "contact": "+92-300-4444444", "ward": "Emergency", "diagnosis": "Infection", "drugs": "Amoxicillin, Paracetamol", "status": "discharged", "addedBy": "usr-001" }
+]
