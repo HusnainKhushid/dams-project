@@ -114,7 +114,7 @@ function setupEventListeners() {
   };
 
   // Add CP Prescription Modal
-  const addCpRxBtn = document.querySelector('#modal-dispense-rx .btn-primary');
+  const addCpRxBtn = document.querySelector('#modal-dispense-rx .btn-primary-g');
   if(addCpRxBtn) addCpRxBtn.onclick = async () => {
     const name = document.getElementById('rx-customer-name').value;
     const cnic = document.getElementById('rx-cnic').value;
@@ -155,6 +155,48 @@ function setupEventListeners() {
       showToast('Hospital Prescription recorded', 'success');
       closeModal('modal-hp-rx');
       loadHpPrescriptions();
+    } catch(e) { showToast(e.message, 'error'); }
+  };
+
+  // Add User Modal (Admin)
+  const addUserBtn = document.querySelector('#modal-add-user .btn-primary');
+  if(addUserBtn) addUserBtn.onclick = async () => {
+    const inputs = document.querySelectorAll('#modal-add-user .form-input, #modal-add-user .form-select');
+    const roleMap = { 'Hospital Pharmacy': 'hp', 'Pharmacy': 'cp', 'Admin': 'admin' };
+    const data = {
+      fullName: inputs[0].value, role: roleMap[inputs[1].value], email: inputs[2].value, password: inputs[5].value
+    };
+    try {
+      await apiCall('/auth/signup', 'POST', data);
+      showToast('User created', 'success');
+      closeModal('modal-add-user');
+      loadAdminUsers();
+    } catch(e) { showToast(e.message, 'error'); }
+  };
+
+  // CP Request from Hospital Modal
+  const cpReqBtn = document.querySelector('#modal-req-hospital .btn-primary-g');
+  if(cpReqBtn) cpReqBtn.onclick = async () => {
+    const inputs = document.querySelectorAll('#modal-req-hospital .form-input, #modal-req-hospital .form-select');
+    const data = { direction: 'CP → HP', targetPharmacy: inputs[0].value, drugName: inputs[1].value, quantity: inputs[2].value, urgency: inputs[3].value, reason: inputs[4].value };
+    try {
+      await apiCall('/transfers', 'POST', data);
+      showToast('Request sent', 'success');
+      closeModal('modal-req-hospital');
+      loadCpTransfers();
+    } catch(e) { showToast(e.message, 'error'); }
+  };
+
+  // HP Transfer Modal
+  const hpTrfBtn = document.querySelector('#modal-transfer .btn-primary');
+  if(hpTrfBtn) hpTrfBtn.onclick = async () => {
+    const inputs = document.querySelectorAll('#modal-transfer .form-input, #modal-transfer .form-select');
+    const data = { direction: 'HP → CP', targetPharmacy: inputs[0].value, drugName: inputs[1].value, quantity: inputs[2].value, urgency: inputs[3].value, reason: inputs[4].value };
+    try {
+      await apiCall('/transfers', 'POST', data);
+      showToast('Transfer initiated', 'success');
+      closeModal('modal-transfer');
+      loadHpTransfers();
     } catch(e) { showToast(e.message, 'error'); }
   };
 }
